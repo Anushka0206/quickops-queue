@@ -44,4 +44,4 @@ Server failures return 500; unsupported methods return 405.
 
 **Incomplete items.** No automated API route or UI tests.
 
-**Time spent.** _Fill in before submitting._
+**Time spent.** _3hr._
